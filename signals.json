@@ -1,20 +1,46 @@
 {
-  "timestamp": "2026-11-28T18:00:16.129185+00:00",
+  "timestamp": "2026-11-28T23:27:44.666975+00:00",
   "stats": {
     "total_scanned": 50,
-    "signals_found": 0,
-    "errors": 15,
-    "scan_duration": 76.587161,
-    "scan_start": "2026-11-28T18:00:16.129185+00:00",
-    "scan_end": "2026-11-28T18:01:32.716346+00:00",
+    "signals_found": 1,
+    "errors": 16,
+    "scan_duration": 74.011601,
+    "scan_start": "2026-11-28T23:27:44.666975+00:00",
+    "scan_end": "2026-11-28T23:28:58.678576+00:00",
     "min_volume": 1000000,
     "timeframe": "1H",
     "strategies": {
-      "A": 0,
+      "A": 1,
       "B": 0,
       "C": 0
     }
   },
-  "signals": [],
-  "next_update": "2026-11-28T18:05:00+00:00"
+  "signals": [
+    {
+      "symbol": "DAIUSDT",
+      "baseAsset": "DAI",
+      "price": 0.99969685,
+      "price_str": "0.999697",
+      "volume_24h": 83867154.0,
+      "volume_24h_str": "83.87M",
+      "price_change_24h": -0.00344,
+      "strategies": [
+        "A"
+      ],
+      "strategy_labels": [
+        "استمرار الاتجاه"
+      ],
+      "rsi": 50.11,
+      "rsi_label": "محايد",
+      "ema_20": 0.99969001,
+      "ema_50": 0.99969281,
+      "ema_200": 0.99966098,
+      "supertrend_dir": 1,
+      "volume_ratio": 0.29,
+      "volume_label": "حجم منخفض 📉",
+      "macd_hist": 8.77e-06,
+      "timestamp": "2026-11-28T23:27:44.666975+00:00"
+    }
+  ],
+  "next_update": "2026-11-29T00:05:00+00:00"
 }
