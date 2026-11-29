@@ -1,46 +1,96 @@
 {
-  "timestamp": "2026-11-29T06:20:31.709905+00:00",
+  "timestamp": "2026-11-29T16:04:00.095870+00:00",
   "stats": {
     "total_scanned": 50,
-    "signals_found": 1,
-    "errors": 15,
-    "scan_duration": 71.600641,
-    "scan_start": "2026-11-29T06:20:31.709905+00:00",
-    "scan_end": "2026-11-29T06:21:43.310546+00:00",
+    "signals_found": 3,
+    "errors": 14,
+    "scan_duration": 73.312383,
+    "scan_start": "2026-11-29T16:04:00.095870+00:00",
+    "scan_end": "2026-11-29T16:05:13.408253+00:00",
     "min_volume": 1000000,
     "timeframe": "1H",
     "strategies": {
-      "A": 1,
+      "A": 3,
       "B": 0,
       "C": 0
     }
   },
   "signals": [
     {
-      "symbol": "LINKUSDT",
-      "baseAsset": "LINK",
-      "price": 9.24300003,
-      "price_str": "9.2430",
-      "volume_24h": 149992595.0,
-      "volume_24h_str": "149.99M",
-      "price_change_24h": 0.95649,
+      "symbol": "XRPUSDT",
+      "baseAsset": "XRP",
+      "price": 0.94499999,
+      "price_str": "0.945000",
+      "volume_24h": 1008261319.0,
+      "volume_24h_str": "1.01B",
+      "price_change_24h": 0.44098,
       "strategies": [
         "A"
       ],
       "strategy_labels": [
         "استمرار الاتجاه"
       ],
-      "rsi": 59.68,
+      "rsi": 60.0,
       "rsi_label": "قريب من ذروة الشراء",
-      "ema_20": 9.1352129,
-      "ema_50": 9.17792678,
-      "ema_200": 8.95700145,
+      "ema_20": 0.93528546,
+      "ema_50": 0.93894777,
+      "ema_200": 0.93514764,
       "supertrend_dir": 1,
-      "volume_ratio": 4.85,
-      "volume_label": "حجم كبير جداً ⚡",
-      "macd_hist": 0.03104925,
-      "timestamp": "2026-11-29T06:20:31.709905+00:00"
+      "volume_ratio": 0.0,
+      "volume_label": "حجم منخفض 📉",
+      "macd_hist": 0.00254213,
+      "timestamp": "2026-11-29T16:04:00.095870+00:00"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "baseAsset": "BNB",
+      "price": 551.95001221,
+      "price_str": "551.9500",
+      "volume_24h": 425656560.0,
+      "volume_24h_str": "425.66M",
+      "price_change_24h": 0.06685,
+      "strategies": [
+        "A"
+      ],
+      "strategy_labels": [
+        "استمرار الاتجاه"
+      ],
+      "rsi": 54.03,
+      "rsi_label": "محايد",
+      "ema_20": 550.02921469,
+      "ema_50": 551.1641256,
+      "ema_200": 551.03683545,
+      "supertrend_dir": 1,
+      "volume_ratio": 0.01,
+      "volume_label": "حجم منخفض 📉",
+      "macd_hist": 0.60857294,
+      "timestamp": "2026-11-29T16:04:00.095870+00:00"
+    },
+    {
+      "symbol": "WBTUSDT",
+      "baseAsset": "WBT",
+      "price": 60.38342285,
+      "price_str": "60.3834",
+      "volume_24h": 48847033.0,
+      "volume_24h_str": "48.85M",
+      "price_change_24h": 0.98352,
+      "strategies": [
+        "A"
+      ],
+      "strategy_labels": [
+        "استمرار الاتجاه"
+      ],
+      "rsi": 63.08,
+      "rsi_label": "قريب من ذروة الشراء",
+      "ema_20": 59.76242566,
+      "ema_50": 59.83066254,
+      "ema_200": 58.76566664,
+      "supertrend_dir": 1,
+      "volume_ratio": 0.0,
+      "volume_label": "حجم منخفض 📉",
+      "macd_hist": 0.14047405,
+      "timestamp": "2026-11-29T16:04:00.095870+00:00"
     }
   ],
-  "next_update": "2026-11-29T07:05:00+00:00"
+  "next_update": "2026-11-29T17:05:00+00:00"
 }
