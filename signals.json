@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-11-28T23:27:44.666975+00:00",
+  "timestamp": "2026-11-29T06:20:31.709905+00:00",
   "stats": {
     "total_scanned": 50,
     "signals_found": 1,
-    "errors": 16,
-    "scan_duration": 74.011601,
-    "scan_start": "2026-11-28T23:27:44.666975+00:00",
-    "scan_end": "2026-11-28T23:28:58.678576+00:00",
+    "errors": 15,
+    "scan_duration": 71.600641,
+    "scan_start": "2026-11-29T06:20:31.709905+00:00",
+    "scan_end": "2026-11-29T06:21:43.310546+00:00",
     "min_volume": 1000000,
     "timeframe": "1H",
     "strategies": {
@@ -17,30 +17,30 @@
   },
   "signals": [
     {
-      "symbol": "DAIUSDT",
-      "baseAsset": "DAI",
-      "price": 0.99969685,
-      "price_str": "0.999697",
-      "volume_24h": 83867154.0,
-      "volume_24h_str": "83.87M",
-      "price_change_24h": -0.00344,
+      "symbol": "LINKUSDT",
+      "baseAsset": "LINK",
+      "price": 9.24300003,
+      "price_str": "9.2430",
+      "volume_24h": 149992595.0,
+      "volume_24h_str": "149.99M",
+      "price_change_24h": 0.95649,
       "strategies": [
         "A"
       ],
       "strategy_labels": [
         "استمرار الاتجاه"
       ],
-      "rsi": 50.11,
-      "rsi_label": "محايد",
-      "ema_20": 0.99969001,
-      "ema_50": 0.99969281,
-      "ema_200": 0.99966098,
+      "rsi": 59.68,
+      "rsi_label": "قريب من ذروة الشراء",
+      "ema_20": 9.1352129,
+      "ema_50": 9.17792678,
+      "ema_200": 8.95700145,
       "supertrend_dir": 1,
-      "volume_ratio": 0.29,
-      "volume_label": "حجم منخفض 📉",
-      "macd_hist": 8.77e-06,
-      "timestamp": "2026-11-28T23:27:44.666975+00:00"
+      "volume_ratio": 4.85,
+      "volume_label": "حجم كبير جداً ⚡",
+      "macd_hist": 0.03104925,
+      "timestamp": "2026-11-29T06:20:31.709905+00:00"
     }
   ],
-  "next_update": "2026-11-29T00:05:00+00:00"
+  "next_update": "2026-11-29T07:05:00+00:00"
 }
