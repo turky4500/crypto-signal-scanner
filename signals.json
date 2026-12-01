@@ -1,171 +1,246 @@
 {
-  "timestamp": "2026-11-30T15:00:23.335901+00:00",
+  "timestamp": "2026-12-01T05:35:53.750735+00:00",
   "stats": {
     "total_scanned": 50,
-    "signals_found": 6,
-    "errors": 13,
-    "scan_duration": 75.389864,
-    "scan_start": "2026-11-30T15:00:23.335901+00:00",
-    "scan_end": "2026-11-30T15:01:38.725765+00:00",
+    "signals_found": 9,
+    "errors": 15,
+    "scan_duration": 72.592287,
+    "scan_start": "2026-12-01T05:35:53.750735+00:00",
+    "scan_end": "2026-12-01T05:37:06.343022+00:00",
     "min_volume": 1000000,
     "timeframe": "1H",
     "strategies": {
-      "A": 6,
+      "A": 9,
       "B": 0,
       "C": 0
     }
   },
   "signals": [
     {
-      "symbol": "BNBUSDT",
-      "baseAsset": "BNB",
-      "price": 551.40997314,
-      "price_str": "551.4100",
-      "volume_24h": 670725791.0,
-      "volume_24h_str": "670.73M",
-      "price_change_24h": -0.21047,
+      "symbol": "BTCUSDT",
+      "baseAsset": "BTC",
+      "price": 60409.12109375,
+      "price_str": "60,409.12",
+      "volume_24h": 34079239544.0,
+      "volume_24h_str": "34.08B",
+      "price_change_24h": 0.63327,
       "strategies": [
         "A"
       ],
       "strategy_labels": [
         "استمرار الاتجاه"
       ],
-      "rsi": 47.38,
-      "rsi_label": "محايد",
-      "ema_20": 552.62411482,
-      "ema_50": 552.56533246,
-      "ema_200": 550.93940898,
+      "rsi": 62.81,
+      "rsi_label": "قريب من ذروة الشراء",
+      "ema_20": 59570.23587364,
+      "ema_50": 59534.196015,
+      "ema_200": 59999.67675972,
       "supertrend_dir": 1,
-      "volume_ratio": 0.0,
+      "volume_ratio": 1.2,
+      "volume_label": "حجم عادي",
+      "macd_hist": 212.61364586,
+      "timestamp": "2026-12-01T05:35:53.750735+00:00"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "baseAsset": "ETH",
+      "price": 1695.57995605,
+      "price_str": "1,695.58",
+      "volume_24h": 12166623266.0,
+      "volume_24h_str": "12.17B",
+      "price_change_24h": 1.38049,
+      "strategies": [
+        "A"
+      ],
+      "strategy_labels": [
+        "استمرار الاتجاه"
+      ],
+      "rsi": 64.1,
+      "rsi_label": "قريب من ذروة الشراء",
+      "ema_20": 1664.73398085,
+      "ema_50": 1658.48985928,
+      "ema_200": 1677.44219569,
+      "supertrend_dir": 1,
+      "volume_ratio": 1.45,
+      "volume_label": "حجم عادي",
+      "macd_hist": 6.8339756,
+      "timestamp": "2026-12-01T05:35:53.750735+00:00"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "baseAsset": "SOL",
+      "price": 73.27999878,
+      "price_str": "73.2800",
+      "volume_24h": 2486592228.0,
+      "volume_24h_str": "2.49B",
+      "price_change_24h": 2.16461,
+      "strategies": [
+        "A"
+      ],
+      "strategy_labels": [
+        "استمرار الاتجاه"
+      ],
+      "rsi": 62.9,
+      "rsi_label": "قريب من ذروة الشراء",
+      "ema_20": 72.08557171,
+      "ema_50": 71.58559954,
+      "ema_200": 71.0446143,
+      "supertrend_dir": 1,
+      "volume_ratio": 0.47,
       "volume_label": "حجم منخفض 📉",
-      "macd_hist": -0.50010259,
-      "timestamp": "2026-11-30T15:00:23.335901+00:00"
+      "macd_hist": 0.27115609,
+      "timestamp": "2026-12-01T05:35:53.750735+00:00"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "baseAsset": "XRP",
+      "price": 0.95020002,
+      "price_str": "0.950200",
+      "volume_24h": 1330739252.0,
+      "volume_24h_str": "1.33B",
+      "price_change_24h": 1.01065,
+      "strategies": [
+        "A"
+      ],
+      "strategy_labels": [
+        "استمرار الاتجاه"
+      ],
+      "rsi": 59.37,
+      "rsi_label": "قريب من ذروة الشراء",
+      "ema_20": 0.94054664,
+      "ema_50": 0.93897889,
+      "ema_200": 0.93809532,
+      "supertrend_dir": 1,
+      "volume_ratio": 0.52,
+      "volume_label": "حجم منخفض 📉",
+      "macd_hist": 0.00252315,
+      "timestamp": "2026-12-01T05:35:53.750735+00:00"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "baseAsset": "BNB",
+      "price": 562.5,
+      "price_str": "562.5000",
+      "volume_24h": 739836097.0,
+      "volume_24h_str": "739.84M",
+      "price_change_24h": 1.31224,
+      "strategies": [
+        "A"
+      ],
+      "strategy_labels": [
+        "استمرار الاتجاه"
+      ],
+      "rsi": 63.3,
+      "rsi_label": "قريب من ذروة الشراء",
+      "ema_20": 555.42054006,
+      "ema_50": 553.62036571,
+      "ema_200": 552.61381164,
+      "supertrend_dir": 1,
+      "volume_ratio": 0.68,
+      "volume_label": "حجم منخفض 📉",
+      "macd_hist": 1.57567634,
+      "timestamp": "2026-12-01T05:35:53.750735+00:00"
     },
     {
       "symbol": "DOGEUSDT",
       "baseAsset": "DOGE",
-      "price": 0.05786,
-      "price_str": "0.057860",
-      "volume_24h": 397762636.0,
-      "volume_24h_str": "397.76M",
-      "price_change_24h": 0.24677,
+      "price": 0.05953,
+      "price_str": "0.059530",
+      "volume_24h": 550626704.0,
+      "volume_24h_str": "550.63M",
+      "price_change_24h": 3.57219,
       "strategies": [
         "A"
       ],
       "strategy_labels": [
         "استمرار الاتجاه"
       ],
-      "rsi": 54.01,
-      "rsi_label": "محايد",
-      "ema_20": 0.05769542,
-      "ema_50": 0.05734958,
-      "ema_200": 0.05630111,
+      "rsi": 60.48,
+      "rsi_label": "قريب من ذروة الشراء",
+      "ema_20": 0.05878697,
+      "ema_50": 0.05803302,
+      "ema_200": 0.05669611,
       "supertrend_dir": 1,
-      "volume_ratio": 0.0,
+      "volume_ratio": 0.68,
       "volume_label": "حجم منخفض 📉",
-      "macd_hist": -1.306e-05,
-      "timestamp": "2026-11-30T15:00:23.335901+00:00"
+      "macd_hist": 0.00015162,
+      "timestamp": "2026-12-01T05:35:53.750735+00:00"
     },
     {
-      "symbol": "EULUSDT",
-      "baseAsset": "EUL",
-      "price": 1.199,
-      "price_str": "1.1990",
-      "volume_24h": 199411220.0,
-      "volume_24h_str": "199.41M",
-      "price_change_24h": 86.23053,
+      "symbol": "LINKUSDT",
+      "baseAsset": "LINK",
+      "price": 9.32800007,
+      "price_str": "9.3280",
+      "volume_24h": 269860869.0,
+      "volume_24h_str": "269.86M",
+      "price_change_24h": 2.29976,
       "strategies": [
         "A"
       ],
       "strategy_labels": [
         "استمرار الاتجاه"
       ],
-      "rsi": 60.7,
+      "rsi": 61.71,
       "rsi_label": "قريب من ذروة الشراء",
-      "ema_20": 1.10758982,
-      "ema_50": 0.92412435,
-      "ema_200": 0.80433174,
+      "ema_20": 9.18922771,
+      "ema_50": 9.15964433,
+      "ema_200": 9.06857001,
       "supertrend_dir": 1,
-      "volume_ratio": 0.0,
+      "volume_ratio": 0.22,
       "volume_label": "حجم منخفض 📉",
-      "macd_hist": 0.00302983,
-      "timestamp": "2026-11-30T15:00:23.335901+00:00"
+      "macd_hist": 0.03467746,
+      "timestamp": "2026-12-01T05:35:53.750735+00:00"
     },
     {
       "symbol": "DAIUSDT",
       "baseAsset": "DAI",
-      "price": 0.99973595,
-      "price_str": "0.999736",
-      "volume_24h": 145945279.0,
-      "volume_24h_str": "145.95M",
-      "price_change_24h": -0.03548,
+      "price": 0.99968982,
+      "price_str": "0.999690",
+      "volume_24h": 225216643.0,
+      "volume_24h_str": "225.22M",
+      "price_change_24h": -0.06107,
       "strategies": [
         "A"
       ],
       "strategy_labels": [
         "استمرار الاتجاه"
       ],
-      "rsi": 51.83,
+      "rsi": 54.2,
       "rsi_label": "محايد",
-      "ema_20": 0.9996297,
-      "ema_50": 0.99963444,
-      "ema_200": 0.99963357,
+      "ema_20": 0.9994349,
+      "ema_50": 0.99952236,
+      "ema_200": 0.99961968,
       "supertrend_dir": 1,
-      "volume_ratio": 0.0,
+      "volume_ratio": 0.28,
       "volume_label": "حجم منخفض 📉",
-      "macd_hist": 1.232e-05,
-      "timestamp": "2026-11-30T15:00:23.335901+00:00"
+      "macd_hist": 2.813e-05,
+      "timestamp": "2026-12-01T05:35:53.750735+00:00"
     },
     {
-      "symbol": "SOXLBUSDT",
-      "baseAsset": "SOXLB",
-      "price": 39.39985275,
-      "price_str": "39.3999",
-      "volume_24h": 60922672.0,
-      "volume_24h_str": "60.92M",
-      "price_change_24h": 3.87758,
+      "symbol": "EULUSDT",
+      "baseAsset": "EUL",
+      "price": 1.15199995,
+      "price_str": "1.1520",
+      "volume_24h": 199976500.0,
+      "volume_24h_str": "199.98M",
+      "price_change_24h": 19.09415,
       "strategies": [
         "A"
       ],
       "strategy_labels": [
         "استمرار الاتجاه"
       ],
-      "rsi": 55.36,
-      "rsi_label": "قريب من ذروة الشراء",
-      "ema_20": 38.93843762,
-      "ema_50": 37.95157074,
-      "ema_200": 35.75685473,
-      "supertrend_dir": 1,
-      "volume_ratio": 0.0,
-      "volume_label": "حجم منخفض 📉",
-      "macd_hist": -0.06485763,
-      "timestamp": "2026-11-30T15:00:23.335901+00:00"
-    },
-    {
-      "symbol": "SHIBUSDT",
-      "baseAsset": "SHIB",
-      "price": 3.64e-06,
-      "price_str": "0.00000364",
-      "volume_24h": 60640649.0,
-      "volume_24h_str": "60.64M",
-      "price_change_24h": 0.57234,
-      "strategies": [
-        "A"
-      ],
-      "strategy_labels": [
-        "استمرار الاتجاه"
-      ],
-      "rsi": 54.01,
+      "rsi": 50.65,
       "rsi_label": "محايد",
-      "ema_20": 3.62e-06,
-      "ema_50": 3.61e-06,
-      "ema_200": 3.6e-06,
+      "ema_20": 1.16869156,
+      "ema_50": 1.04302706,
+      "ema_200": 0.85100612,
       "supertrend_dir": 1,
-      "volume_ratio": 0.0,
+      "volume_ratio": 0.15,
       "volume_label": "حجم منخفض 📉",
-      "macd_hist": 0.0,
-      "timestamp": "2026-11-30T15:00:23.335901+00:00"
+      "macd_hist": -0.03175983,
+      "timestamp": "2026-12-01T05:35:53.750735+00:00"
     }
   ],
-  "next_update": "2026-11-30T15:05:00+00:00"
+  "next_update": "2026-12-01T06:05:00+00:00"
 }
