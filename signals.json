@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-02T01:37:59.635170+00:00",
+  "timestamp": "2026-12-03T00:02:50.415103+00:00",
   "stats": {
     "total_scanned": 50,
-    "signals_found": 3,
-    "errors": 15,
-    "scan_duration": 77.873352,
-    "scan_start": "2026-12-02T01:37:59.635170+00:00",
-    "scan_end": "2026-12-02T01:39:17.508522+00:00",
+    "signals_found": 1,
+    "errors": 14,
+    "scan_duration": 65.064703,
+    "scan_start": "2026-12-03T00:02:50.415103+00:00",
+    "scan_end": "2026-12-03T00:03:55.479806+00:00",
     "min_volume": 1000000,
     "timeframe": "1H",
     "strategies": {
-      "A": 2,
-      "B": 1,
+      "A": 1,
+      "B": 0,
       "C": 0
     }
   },
@@ -19,78 +19,28 @@
     {
       "symbol": "USDGUSDT",
       "baseAsset": "USDG",
-      "price": 5.19770861,
-      "price_str": "5.1977",
-      "volume_24h": 448844843.0,
-      "volume_24h_str": "448.84M",
-      "price_change_24h": 0.0054,
+      "price": 5.14489841,
+      "price_str": "5.1449",
+      "volume_24h": 394173860.0,
+      "volume_24h_str": "394.17M",
+      "price_change_24h": -0.00944,
       "strategies": [
-        "B"
+        "A"
       ],
       "strategy_labels": [
-        "تقاطع الزخم"
+        "استمرار الاتجاه"
       ],
-      "rsi": 59.62,
+      "rsi": 59.26,
       "rsi_label": "قريب من ذروة الشراء",
-      "ema_20": 5.19672083,
-      "ema_50": 5.19669368,
-      "ema_200": 5.19838204,
-      "supertrend_dir": 0,
-      "volume_ratio": 2.23,
-      "volume_label": "حجم كبير 📈",
-      "macd_hist": 4.447e-05,
-      "timestamp": "2026-12-02T01:37:59.635170+00:00"
-    },
-    {
-      "symbol": "EULUSDT",
-      "baseAsset": "EUL",
-      "price": 1.19500005,
-      "price_str": "1.1950",
-      "volume_24h": 105552250.0,
-      "volume_24h_str": "105.55M",
-      "price_change_24h": 10.78457,
-      "strategies": [
-        "A"
-      ],
-      "strategy_labels": [
-        "استمرار الاتجاه"
-      ],
-      "rsi": 51.38,
-      "rsi_label": "محايد",
-      "ema_20": 1.17979667,
-      "ema_50": 1.12718623,
-      "ema_200": 0.87497187,
+      "ema_20": 4.41480593,
+      "ema_50": 4.70195737,
+      "ema_200": 5.04200004,
       "supertrend_dir": 1,
-      "volume_ratio": 0.18,
+      "volume_ratio": 0.0,
       "volume_label": "حجم منخفض 📉",
-      "macd_hist": -0.00376784,
-      "timestamp": "2026-12-02T01:37:59.635170+00:00"
-    },
-    {
-      "symbol": "NVDABUSDT",
-      "baseAsset": "NVDAB",
-      "price": 155.59877014,
-      "price_str": "155.5988",
-      "volume_24h": 80120074.0,
-      "volume_24h_str": "80.12M",
-      "price_change_24h": 2.62541,
-      "strategies": [
-        "A"
-      ],
-      "strategy_labels": [
-        "استمرار الاتجاه"
-      ],
-      "rsi": 51.24,
-      "rsi_label": "محايد",
-      "ema_20": 155.86330874,
-      "ema_50": 153.91709244,
-      "ema_200": 151.83467871,
-      "supertrend_dir": 1,
-      "volume_ratio": 0.64,
-      "volume_label": "حجم منخفض 📉",
-      "macd_hist": -0.37776516,
-      "timestamp": "2026-12-02T01:37:59.635170+00:00"
+      "macd_hist": 0.22592079,
+      "timestamp": "2026-12-03T00:02:50.415103+00:00"
     }
   ],
-  "next_update": "2026-12-02T02:05:00+00:00"
+  "next_update": "2026-12-03T00:05:00+00:00"
 }
