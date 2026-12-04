@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-03T00:02:50.415103+00:00",
+  "timestamp": "2026-12-04T00:54:09.261979+00:00",
   "stats": {
     "total_scanned": 50,
     "signals_found": 1,
-    "errors": 14,
-    "scan_duration": 65.064703,
-    "scan_start": "2026-12-03T00:02:50.415103+00:00",
-    "scan_end": "2026-12-03T00:03:55.479806+00:00",
+    "errors": 13,
+    "scan_duration": 69.025601,
+    "scan_start": "2026-12-04T00:54:09.261979+00:00",
+    "scan_end": "2026-12-04T00:55:18.287580+00:00",
     "min_volume": 1000000,
     "timeframe": "1H",
     "strategies": {
@@ -19,28 +19,28 @@
     {
       "symbol": "USDGUSDT",
       "baseAsset": "USDG",
-      "price": 5.14489841,
-      "price_str": "5.1449",
-      "volume_24h": 394173860.0,
-      "volume_24h_str": "394.17M",
-      "price_change_24h": -0.00944,
+      "price": 5.14347887,
+      "price_str": "5.1435",
+      "volume_24h": 898710017.0,
+      "volume_24h_str": "898.71M",
+      "price_change_24h": 0.01577,
       "strategies": [
         "A"
       ],
       "strategy_labels": [
         "استمرار الاتجاه"
       ],
-      "rsi": 59.26,
+      "rsi": 58.81,
       "rsi_label": "قريب من ذروة الشراء",
-      "ema_20": 4.41480593,
-      "ema_50": 4.70195737,
-      "ema_200": 5.04200004,
+      "ema_20": 5.09580363,
+      "ema_50": 4.99467687,
+      "ema_200": 5.11588501,
       "supertrend_dir": 1,
       "volume_ratio": 0.0,
       "volume_label": "حجم منخفض 📉",
-      "macd_hist": 0.22592079,
-      "timestamp": "2026-12-03T00:02:50.415103+00:00"
+      "macd_hist": -0.02099097,
+      "timestamp": "2026-12-04T00:54:09.261979+00:00"
     }
   ],
-  "next_update": "2026-12-03T00:05:00+00:00"
+  "next_update": "2026-12-04T01:05:00+00:00"
 }
