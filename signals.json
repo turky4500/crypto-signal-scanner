@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-04T13:30:50.383181+00:00",
+  "timestamp": "2026-12-04T21:52:57.184688+00:00",
   "stats": {
     "total_scanned": 50,
-    "signals_found": 2,
-    "errors": 13,
-    "scan_duration": 64.305918,
-    "scan_start": "2026-12-04T13:30:50.383181+00:00",
-    "scan_end": "2026-12-04T13:31:54.689099+00:00",
+    "signals_found": 1,
+    "errors": 12,
+    "scan_duration": 62.025718,
+    "scan_start": "2026-12-04T21:52:57.184688+00:00",
+    "scan_end": "2026-12-04T21:53:59.210406+00:00",
     "min_volume": 1000000,
     "timeframe": "1H",
     "strategies": {
-      "A": 2,
+      "A": 1,
       "B": 0,
       "C": 0
     }
@@ -19,53 +19,28 @@
     {
       "symbol": "USDGUSDT",
       "baseAsset": "USDG",
-      "price": 5.14173365,
-      "price_str": "5.1417",
-      "volume_24h": 705026019.0,
-      "volume_24h_str": "705.03M",
-      "price_change_24h": 0.00401,
+      "price": 5.14085817,
+      "price_str": "5.1409",
+      "volume_24h": 623200129.0,
+      "volume_24h_str": "623.20M",
+      "price_change_24h": -0.00998,
       "strategies": [
         "A"
       ],
       "strategy_labels": [
         "استمرار الاتجاه"
       ],
-      "rsi": 57.89,
-      "rsi_label": "قريب من ذروة الشراء",
-      "ema_20": 5.13061323,
-      "ema_50": 5.05512213,
-      "ema_200": 5.11928472,
+      "rsi": 53.52,
+      "rsi_label": "محايد",
+      "ema_20": 5.14051329,
+      "ema_50": 5.08075653,
+      "ema_200": 5.12155338,
       "supertrend_dir": 1,
-      "volume_ratio": 3.09,
-      "volume_label": "حجم كبير جداً ⚡",
-      "macd_hist": -0.01224455,
-      "timestamp": "2026-12-04T13:30:50.383181+00:00"
-    },
-    {
-      "symbol": "DAIUSDT",
-      "baseAsset": "DAI",
-      "price": 0.99988532,
-      "price_str": "0.999885",
-      "volume_24h": 274700133.0,
-      "volume_24h_str": "274.70M",
-      "price_change_24h": 0.02192,
-      "strategies": [
-        "A"
-      ],
-      "strategy_labels": [
-        "استمرار الاتجاه"
-      ],
-      "rsi": 57.29,
-      "rsi_label": "قريب من ذروة الشراء",
-      "ema_20": 0.9996206,
-      "ema_50": 0.99958826,
-      "ema_200": 0.99961274,
-      "supertrend_dir": 1,
-      "volume_ratio": 0.0,
-      "volume_label": "حجم منخفض 📉",
-      "macd_hist": 2.292e-05,
-      "timestamp": "2026-12-04T13:30:50.383181+00:00"
+      "volume_ratio": 1.5,
+      "volume_label": "حجم فوق المتوسط 📊",
+      "macd_hist": -0.00686145,
+      "timestamp": "2026-12-04T21:52:57.184688+00:00"
     }
   ],
-  "next_update": "2026-12-04T14:05:00+00:00"
+  "next_update": "2026-12-04T22:05:00+00:00"
 }
