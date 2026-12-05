@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-04T21:52:57.184688+00:00",
+  "timestamp": "2026-12-05T03:27:03.761489+00:00",
   "stats": {
     "total_scanned": 50,
-    "signals_found": 1,
+    "signals_found": 2,
     "errors": 12,
-    "scan_duration": 62.025718,
-    "scan_start": "2026-12-04T21:52:57.184688+00:00",
-    "scan_end": "2026-12-04T21:53:59.210406+00:00",
+    "scan_duration": 67.626256,
+    "scan_start": "2026-12-05T03:27:03.761489+00:00",
+    "scan_end": "2026-12-05T03:28:11.387745+00:00",
     "min_volume": 1000000,
     "timeframe": "1H",
     "strategies": {
-      "A": 1,
+      "A": 2,
       "B": 0,
       "C": 0
     }
@@ -19,28 +19,53 @@
     {
       "symbol": "USDGUSDT",
       "baseAsset": "USDG",
-      "price": 5.14085817,
-      "price_str": "5.1409",
-      "volume_24h": 623200129.0,
-      "volume_24h_str": "623.20M",
-      "price_change_24h": -0.00998,
+      "price": 5.14170694,
+      "price_str": "5.1417",
+      "volume_24h": 772563180.0,
+      "volume_24h_str": "772.56M",
+      "price_change_24h": -0.00322,
       "strategies": [
         "A"
       ],
       "strategy_labels": [
         "استمرار الاتجاه"
       ],
-      "rsi": 53.52,
+      "rsi": 52.29,
       "rsi_label": "محايد",
-      "ema_20": 5.14051329,
-      "ema_50": 5.08075653,
-      "ema_200": 5.12155338,
+      "ema_20": 5.14365149,
+      "ema_50": 5.09500582,
+      "ema_200": 5.11166552,
       "supertrend_dir": 1,
-      "volume_ratio": 1.5,
-      "volume_label": "حجم فوق المتوسط 📊",
-      "macd_hist": -0.00686145,
-      "timestamp": "2026-12-04T21:52:57.184688+00:00"
+      "volume_ratio": 0.54,
+      "volume_label": "حجم منخفض 📉",
+      "macd_hist": -0.00493282,
+      "timestamp": "2026-12-05T03:27:03.761489+00:00"
+    },
+    {
+      "symbol": "FIDDUSDT",
+      "baseAsset": "FIDD",
+      "price": 0.9996956,
+      "price_str": "0.999696",
+      "volume_24h": 171684281.0,
+      "volume_24h_str": "171.68M",
+      "price_change_24h": 0.01621,
+      "strategies": [
+        "A"
+      ],
+      "strategy_labels": [
+        "استمرار الاتجاه"
+      ],
+      "rsi": 51.81,
+      "rsi_label": "محايد",
+      "ema_20": 0.99955429,
+      "ema_50": 0.99956991,
+      "ema_200": 0.99964472,
+      "supertrend_dir": 1,
+      "volume_ratio": 0.69,
+      "volume_label": "حجم منخفض 📉",
+      "macd_hist": 1.186e-05,
+      "timestamp": "2026-12-05T03:27:03.761489+00:00"
     }
   ],
-  "next_update": "2026-12-04T22:05:00+00:00"
+  "next_update": "2026-12-05T04:05:00+00:00"
 }
